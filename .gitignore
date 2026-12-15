@@ -1,0 +1,9 @@
+*.swp
+*.DS_Store
+*.tmp
+tmp/
+build/
+.cache/
+.vscode/*
+.venv/
+__pycache__/
